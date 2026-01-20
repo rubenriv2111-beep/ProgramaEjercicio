@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset= "UTF-8">
+	<title> Mi Primera Página WEB en HTML </title>
+</head>
+
+<body>
+	<h2> Iniciar Sesión </h2>	
+	<label> Usuario: </label>
+	<input type="text" id="Usuario"> <br></br>
+	<label> Contraseña: </label>
+        <input type="password" id="Contraseña"> <br></br>
+	<button onclick= "login()"> Ingresar </button>
+	<p id="error" style = "color:red;"> </p>
+	<div id="Contenido" style="display:none"; margin-top:20px;>
+	        <h3> Contenido protegido </h3>
+        	<p> Has iniciado sesion correctamente. </p>
+    	</div>
+</body>	
+</html>
+
+
+
+
